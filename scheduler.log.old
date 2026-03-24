@@ -1,0 +1,365 @@
+========================================
+[2026-03-16 23:24:55] タスクスケジューラー実行開始
+
+📅 タスクスケジューラー - 2026-03-16
+🕐 実行時刻: 2026-03-16 23:24
+==================================================
+
+📥 Notion からタスクを取得中...
+✅ 8 件のタスクを取得
+
+🔄 タスクを並び替え中...
+
+📅 Google Calendar から予定を取得中...
+✅ 40 件の予定を取得
+
+⏰ タイムボクシングで時間割り当て中...
+✅ 歯医者を予約する: 03/17 09:00-10:00
+✅ 右頬のあざ：経過メモをつける: 03/17 10:00-12:00
+✅ 銀行口座関連（手続き整理）: 03/17 17:00-18:00
+✅ 病院（必要書類・予約確認）: 03/18 09:00-10:00
+✅ タスク管理を構築する: 03/18 13:00-14:00
+✅ 研修準備（持ち物・事前課題チェック）: 03/18 17:00-18:00
+✅ タスク委託AI：運用ルール案を作る: 03/18 10:00-12:00
+✅ 髪切りに行く（予約）: 03/19 13:00-14:00
+
+💾 Notion DB を更新中...
+
+✅ 完了！
+[2026-03-16 23:25:05] タスクスケジューラー実行完了
+
+========================================
+[2026-03-16 23:40:22] タスクスケジューラー実行開始
+
+📅 タスクスケジューラー - 2026-03-16
+🕐 実行時刻: 2026-03-16 23:40
+==================================================
+
+📥 Notion からタスクを取得中...
+✅ 8 件のタスクを取得
+
+🔄 タスクを並び替え中...
+
+📅 Google Calendar から予定を取得中...
+✅ 40 件の予定を取得
+🗑️  既存のスケジュールをクリア中...
+❌ クリア失敗: 銀行口座関連（手続き整理） - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: 歯医者を予約する - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: タスク管理を構築する - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: 研修準備（持ち物・事前課題チェック） - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: 右頬のあざ：経過メモをつける - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: 病院（必要書類・予約確認） - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: 髪切りに行く（予約） - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+❌ クリア失敗: タスク委託AI：運用ルール案を作る - body failed validation. Fix one:
+body.properties.実行日時.title should be defined, instead was `undefined`.
+body.properties.実行日時.rich_text should be defined, instead was `undefined`.
+body.properties.実行日時.number should be defined, instead was `undefined`.
+body.properties.実行日時.url should be defined, instead was `undefined`.
+body.properties.実行日時.select should be defined, instead was `undefined`.
+body.properties.実行日時.multi_select should be defined, instead was `undefined`.
+body.properties.実行日時.people should be defined, instead was `undefined`.
+body.properties.実行日時.email should be defined, instead was `undefined`.
+body.properties.実行日時.phone_number should be defined, instead was `undefined`.
+body.properties.実行日時.date should be defined, instead was `undefined`.
+body.properties.実行日時.checkbox should be defined, instead was `undefined`.
+body.properties.実行日時.relation should be defined, instead was `undefined`.
+body.properties.実行日時.files should be defined, instead was `undefined`.
+body.properties.実行日時.status should be defined, instead was `undefined`.
+body.properties.実行日時.place should be defined, instead was `undefined`.
+body.properties.実行日時.id should be defined, instead was `undefined`.
+body.properties.実行日時.name should be defined, instead was `undefined`.
+body.properties.実行日時.start should be defined, instead was `undefined`.
+body.properties.実行日時.lat should be defined, instead was `undefined`.
+✅ 0 件のスケジュールをクリア
+
+⏰ タイムボクシングで時間割り当て中（3日分）...
+✅ 歯医者を予約する: 03/17 09:00-10:00
+✅ 右頬のあざ：経過メモをつける: 03/17 10:00-12:00
+✅ 銀行口座関連（手続き整理）: 03/17 17:00-18:00
+✅ 病院（必要書類・予約確認）: 03/18 09:00-10:00
+✅ タスク管理を構築する: 03/18 13:00-14:00
+✅ 研修準備（持ち物・事前課題チェック）: 03/18 17:00-18:00
+✅ タスク委託AI：運用ルール案を作る: 03/18 10:00-12:00
+⚠️  スケジュールできませんでした: 髪切りに行く（予約）
+
+💾 Notion DB を更新中...
+
+✅ 完了！
+[2026-03-16 23:40:32] タスクスケジューラー実行完了
+
+========================================
+[2026-03-16 23:40:44] タスクスケジューラー実行開始
+
+📅 タスクスケジューラー - 2026-03-16
+🕐 実行時刻: 2026-03-16 23:40
+==================================================
+
+📥 Notion からタスクを取得中...
+✅ 8 件のタスクを取得
+
+🔄 タスクを並び替え中...
+
+📅 Google Calendar から予定を取得中...
+✅ 40 件の予定を取得
+🗑️  既存のスケジュールをクリア中...
+✅ 8 件のスケジュールをクリア
+
+⏰ タイムボクシングで時間割り当て中（3日分）...
+✅ 歯医者を予約する: 03/17 09:00-10:00
+✅ 右頬のあざ：経過メモをつける: 03/17 10:00-12:00
+✅ 銀行口座関連（手続き整理）: 03/17 17:00-18:00
+✅ 病院（必要書類・予約確認）: 03/18 09:00-10:00
+✅ タスク管理を構築する: 03/18 13:00-14:00
+✅ 研修準備（持ち物・事前課題チェック）: 03/18 17:00-18:00
+✅ タスク委託AI：運用ルール案を作る: 03/18 10:00-12:00
+⚠️  スケジュールできませんでした: 髪切りに行く（予約）
+
+💾 Notion DB を更新中...
+
+✅ 完了！
+[2026-03-16 23:41:08] タスクスケジューラー実行完了
+
+========================================
+[2026-03-16 23:47:49] タスクスケジューラー実行開始
+
+📅 タスクスケジューラー - 2026-03-16
+🕐 実行時刻: 2026-03-16 23:47
+==================================================
+
+📥 Notion からタスクを取得中...
+✅ 8 件のタスクを取得
+
+🔄 タスクを並び替え中...
+
+📅 Google Calendar から予定を取得中...
+✅ 40 件の予定を取得
+🗑️  既存のスケジュールをクリア中...
+✅ 7 件のスケジュールをクリア
+
+⏰ タイムボクシングで時間割り当て中（3日分）...
+✅ 歯医者を予約する: 03/17 09:00-10:00
+✅ 右頬のあざ：経過メモをつける: 03/17 10:00-12:00
+✅ 銀行口座関連（手続き整理）: 03/17 13:30-16:30
+✅ 病院（必要書類・予約確認）: 03/17 17:00-18:00
+✅ タスク管理を構築する: 03/17 16:30-17:00
+✅ 研修準備（持ち物・事前課題チェック）: 03/18 13:00-16:00
+✅ タスク委託AI：運用ルール案を作る: 03/18 10:00-12:00
+✅ 髪切りに行く（予約）: 03/18 16:00-17:00
+
+💾 Notion DB を更新中...
+
+✅ 完了！
+[2026-03-16 23:48:13] タスクスケジューラー実行完了
+
+========================================
+[2026-03-17 00:03:23] タスクスケジューラー実行開始
+
+📅 タスクスケジューラー - 2026-03-17
+🕐 実行時刻: 2026-03-17 00:03
+==================================================
+
+📥 Notion からタスクを取得中...
+✅ 8 件のタスクを取得
+
+🔄 タスクを並び替え中...
+
+📅 Google Calendar から予定を取得中...
+✅ 38 件の予定を取得
+🗑️  既存のスケジュールをクリア中...
+✅ 8 件のスケジュールをクリア
+
+🎯 1日分のタスクを選別中...
+📊 選択タスク数: 8 件 / 総見積時間: 0.1 時間
+
+⏰ タイムボクシングで時間割り当て中（3日分）...
+✅ 歯医者を予約する: 03/17 07:00-07:01 (カエル, 優先度3)
+✅ 右頬のあざ：経過メモをつける: 03/17 07:01-07:02 (集中, 優先度3)
+✅ 銀行口座関連（手続き整理）: 03/17 07:02-07:03 (作業, 優先度3)
+✅ 病院（必要書類・予約確認）: 03/17 07:03-07:04 (カエル, 優先度3)
+✅ タスク管理を構築する: 03/17 07:04-07:05 (作業, 優先度3)
+✅ 研修準備（持ち物・事前課題チェック）: 03/17 07:05-07:06 (作業, 優先度3)
+✅ タスク委託AI：運用ルール案を作る: 03/17 07:06-07:07 (集中, 優先度2)
+✅ 髪切りに行く（予約）: 03/17 13:30-13:31 (作業, 優先度2)
+
+💾 Notion DB を更新中...
+
+✅ 完了！
+[2026-03-17 00:04:25] タスクスケジューラー実行完了
+
+========================================
+[2026-03-17 00:04:40] タスクスケジューラー実行開始
+
+📅 タスクスケジューラー - 2026-03-17
+🕐 実行時刻: 2026-03-17 00:04
+==================================================
+
+📥 Notion からタスクを取得中...
+✅ 8 件のタスクを取得
+
+🔍 デバッグ: 最初のタスクのプロパティ構造
+  - 締切日: {'id': 'E%3EQm', 'type': 'date', 'date': {'start': '2026-03-18', 'end': None, 'time_zone': None}}
+  - 実行日時: {'id': 'EKwI', 'type': 'date', 'date': {'start': '2026-03-17T07:02:00.000+09:00', 'end': '2026-03-17T07:03:00.000+09:00', 'time_zone': None}}
+  - ステータス: {'id': 'FlZx', 'type': 'status', 'status': {'id': 'c505a507-1126-4e9e-bd53-1c2a1313f98b', 'name': '未着手', 'color': 'default'}}
+  - 見積時間: {'id': '%5CLe%7B', 'type': 'number', 'number': 1}
+  - タスクタイプ: {'id': 'iDSK', 'type': 'select', 'select': {'id': '~Vuz', 'name': '作業', 'color': 'green'}}
+  - 優先度: {'id': '%7B%7DkR', 'type': 'select', 'select': {'id': ':Rnb', 'name': '中', 'color': 'red'}}
+  - 名前: {'id': 'title', 'type': 'title', 'title': [{'type': 'text', 'text': {'content': '銀行口座関連（手続き整理）', 'link': None}, 'annotations': {'bold': False, 'italic': False, 'strikethrough': False, 'underline': False, 'code': False, 'color': 'default'}, 'plain_text': '銀行口座関連（手続き整理）', 'href': None}]}
+
+🔄 タスクを並び替え中...
+
+📅 Google Calendar から予定を取得中...
+✅ 38 件の予定を取得
+🗑️  既存のスケジュールをクリア中...
+✅ 8 件のスケジュールをクリア
+
+🎯 1日分のタスクを選別中...
+📊 選択タスク数: 8 件 / 総見積時間: 0.1 時間
+
+⏰ タイムボクシングで時間割り当て中（3日分）...
+✅ 歯医者を予約する: 03/17 07:00-07:01 (カエル, 優先度3)
+✅ 右頬のあざ：経過メモをつける: 03/17 07:01-07:02 (集中, 優先度3)
+✅ 銀行口座関連（手続き整理）: 03/17 07:02-07:03 (作業, 優先度3)
+✅ 病院（必要書類・予約確認）: 03/17 07:03-07:04 (カエル, 優先度3)
+✅ タスク管理を構築する: 03/17 07:04-07:05 (作業, 優先度3)
+✅ 研修準備（持ち物・事前課題チェック）: 03/17 07:05-07:06 (作業, 優先度3)
+✅ タスク委託AI：運用ルール案を作る: 03/17 07:06-07:07 (集中, 優先度2)
+✅ 髪切りに行く（予約）: 03/17 13:30-13:31 (作業, 優先度2)
+
+💾 Notion DB を更新中...
+
+✅ 完了！
+[2026-03-17 00:05:27] タスクスケジューラー実行完了
+
